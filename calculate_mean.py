@@ -1,3 +1,4 @@
+# Some note
 import  numpy as np
 
 def calculate_mean(data):
